@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
-import logo from "../assets/agriquiz_branding_logo.png";
+import logo from "../assets/logo.webp";
 
 const Navbar = () => {
   const [expanded, setExpanded] = useState(false);
